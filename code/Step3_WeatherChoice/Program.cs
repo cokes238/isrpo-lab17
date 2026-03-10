@@ -1,4 +1,4 @@
-//Начало
+﻿//Начало
 Console.WriteLine ("Выбор одежды по погоде");
 Console.Write("Введите текущую температуру (°C): ");
 int temperature = Convert.ToInt32(Console.ReadLine());
